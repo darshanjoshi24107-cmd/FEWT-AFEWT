@@ -2,6 +2,25 @@
 🎯 Part 1: List Rendering Components
 StudentList.jsx, ProductList.jsx, FacultyList.jsx
 These three components demonstrate the same list rendering pattern with different data:
+src/Labs/Lab-2/
+├── StudentList.jsx           # Basic list rendering
+├── ProductList.jsx           # Basic list rendering
+├── FacultyList.jsx           # Basic list rendering
+├── LoginForm.jsx             # Props for static data & callbacks
+├── components-1/             # Prop Drilling Example 1 (6 levels)
+│   ├── A.jsx                 # Root - receives name/setName from parent
+│   ├── B.jsx                 # Middle - has own state, passes props down
+│   ├── C.jsx                 # Pass-through only
+│   ├── D.jsx                 # Pass-through only
+│   ├── E.jsx                 # Pass-through only (drops setName)
+│   └── F.jsx                 # Leaf - consumes name only
+└── components-2/             # Prop Drilling Example 2 (6 levels)
+    ├── A.jsx                 # Root - has own state, passes text+name+setName
+    ├── B.jsx                 # Middle - passes text+name+setName
+    ├── C.jsx                 # Pass-through only
+    ├── D.jsx                 # Pass-through only (drops setName)
+    ├── E.jsx                 # Pass-through only
+    └── F.jsx                 # Leaf - consumes name only
 
 // StudentList.jsx
 function StudentList() {
